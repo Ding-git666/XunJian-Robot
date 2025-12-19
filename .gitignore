@@ -1,0 +1,20 @@
+# Keil MDK files
+*.uvoptx
+*.uvguix
+*.bak
+*.dep
+*.o
+*.d
+*.crf
+*.iex
+*.lnp
+*.sct
+*.lst
+*.map
+*.htm
+*.axf
+/MDK-ARM/DebugConfig/
+/MDK-ARM/RTE/
+/MDK-ARM/Listings/
+/MDK-ARM/Objects/
+.vscode/
